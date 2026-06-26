@@ -1,6 +1,6 @@
 [submodule "lib/deps/warpcore"]
         path = lib/deps/warpcore
-        url = https://github.com/NTAP/warpcore.git
+        url = https://github.com/miri64/warpcore.git
 [submodule "lib/deps/picotls"]
         path = lib/deps/picotls
         url = https://github.com/h2o/picotls.git
@@ -9,4 +9,4 @@
         url = https://github.com/private-octopus/picoquic.git
 [submodule "lib/deps/timeout"]
 	path = lib/deps/timeout
-	url = https://github.com/larseggert/timeout.git
+	url = https://github.com/miri64/timeout.git
